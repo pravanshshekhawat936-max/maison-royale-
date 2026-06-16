@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison Royale Héritage</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b0b0b;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: black;
+            border-bottom: 1px solid gold;
+        }
+
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 28px;
+            font-weight: bold;
+            color: gold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        .hero {
+            height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)), url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-content h1 {
+            font-size: 70px;
+            font-family: 'Cinzel', serif;
+            color: gold;
+        }
+
+        .hero-content p {
+            font-size: 20px;
+            margin-top: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 35px;
+            background: gold;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 40px;
+            margin: 80px 0 40px;
+            font-family: 'Cinzel', serif;
+            color: gold;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 0 8% 80px;
+        }
+
+        .card {
+            background: #151515;
+            border: 1px solid #333;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .price {
+            color: gold;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .ai-section {
+            padding: 80px 8%;
+            text-align: center;
+            background: #111;
+        }
+
+        .ai-avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid gold;
+            margin-bottom: 20px;
+        }
+
+        .reviews {
+            padding: 80px 8%;
+        }
+
+        .review-box {
+            background: #151515;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 4px solid gold;
+        }
+
+        footer {
+            background: black;
+            padding: 40px;
+            text-align: center;
+            border-top: 1px solid gold;
+        }
+        
+        footer p {
+            margin: 10px 0;
+            color: #bbb;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Maison Royale Héritage</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Shop</a>
+            <a href="#">Collections</a>
+            <a href="#">AI Stylist</a>
+            <a href="#">Reviews</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Royal Fashion Redefined</h1>
+            <p>Born of heritage. Crafted for royalty.</p>
+            <a href="#" class="btn">Shop Collection</a>
+        </div>
+    </section>
+
+    <h2 class="section-title">Featured Collection</h2>
+
+    <section class="products">
+        <div class="card">
+            <img src="https://picsum.photos/500/600?1" alt="Sherwani">
+            <div class="card-content">
+                <h3>Royal Heritage Sherwani</h3>
+                <div class="price">₹12,999</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/500/600?2" alt="Jacket">
+            <div class="card-content">
+                <h3>Rajput Legacy Jacket</h3>
+                <div class="price">₹5,999</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/500/600?3" alt="Polo">
+            <div class="card-content">
+                <h3>Maharaja Polo Shirt</h3>
+                <div class="price">₹2,999</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="ai-section">
+        <img class="ai-avatar" src="https://picsum.photos/300" alt="AI Avatar">
+        <h2 class="section-title">AI Fashion Advisor</h2>
+        <p>Get personalized fashion recommendations, size guidance, and styling suggestions.</p>
+    </section>
+
+    <section class="reviews">
+        <h2 class="section-title">Customer Reviews</h2>
+        <div class="review-box">★★★★★ Premium quality and luxury finishing.</div>
+        <div class="review-box">★★★★★ Perfect blend of heritage and modern fashion.</div>
+        <div class="review-box">★★★★★ Truly feels like a royal brand.</div>
+    </section>
+
+    <footer>
+        <h3>Maison Royale Héritage</h3>
+        <p>pravanshshekhawat936@gmail.com</p>
+        <p>Instagram: @pravansh_shekhawat</p>
+        <p>All India Delivery Available</p>
+    </footer>
+
+</body>
+  </html>
